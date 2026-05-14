@@ -1,0 +1,7 @@
+feature,pearson_r,p_value,relationship_strength
+age,0.027932,0.002213,negligible
+focus_level,-0.024572,0.007105,negligible
+daily_screen_time_hours,0.0163,0.074174,negligible
+task_completion_rate,-0.010678,0.242152,negligible
+sleep_hours,-0.00217,0.812128,negligible
+reels_watch_time_hours,0.00076,0.933654,negligible

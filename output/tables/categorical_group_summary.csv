@@ -1,0 +1,7 @@
+feature,category,count,mean_attention_span_score,std_attention_span_score
+platform,Instagram Reels,4033,5.447054,2.602645
+platform,TikTok,3994,5.563706,2.574392
+platform,YouTube Shorts,3973,5.443763,2.614969
+stress_level,High,4031,5.493359,2.623204
+stress_level,Low,3970,5.452322,2.580852
+stress_level,Medium,3999,5.508385,2.589028

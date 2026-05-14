@@ -1,0 +1,11 @@
+{
+  "source_file": "reels_attention_span_dataset_12000.csv",
+  "rows": 12000,
+  "columns": 10,
+  "missing_values_total": 0,
+  "target_column": "attention_span_score",
+  "target_mean": 5.4848,
+  "target_std": 2.5978,
+  "target_min": 1.0,
+  "target_max": 10.0
+}
