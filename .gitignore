@@ -1,0 +1,10 @@
+.venv/
+.mpl_cache/
+.matplotlib/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.sqlite3
+.env
+.env.*
